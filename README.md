@@ -13,16 +13,16 @@ Here are some ideas to get you started:
 -->
 
 ### Projects
-- [ogui](https://github.com/kristensala/ogui) (*Odin, SDL3, OpenGL*)
+- [ogui](https://github.com/kristensala/ogui) <code>(*Odin, SDL3, OpenGL*)</code> ```#in-progress```
   - SDL3 and OpenGL wrapper
-- [carl_gustaf](https://github.com/kristensala/carl_gustaf) (*C, C++, Odin, Win32*)
+- [carl_gustaf](https://github.com/kristensala/carl_gustaf) <code>(*C, C++, Odin, Win32*)</code> ```#in-progress```
   - Application launcher for windows using Win32 api
-- [slate](https://github.com/kristensala/slate) (*Odin, SDL3*)
+- [slate](https://github.com/kristensala/slate) <code>(*Odin, SDL3*)</code>
   - Experimental text editor using SDL3 and attempt to render text on screen
-- [music_player](https://github.com/kristensala/music_player) (*Odin, RayLib*)
+- [music_player](https://github.com/kristensala/music_player) <code>(*Odin, RayLib*)</code> ```#in-progress```
   - Music player build in Odin using raylib. With custom parsing of mp3, wav and flac files
   - Integration with dBus on Linux
-- [search_demo](https://github.com/kristensala/search_demo) (*Odin*)
+- [search_demo](https://github.com/kristensala/search_demo) <code>(*Odin*)</code>
   - Testing text search algoritms (Damerau-Levenshtein).
   - Q-gram/trigram/n-gram
   - Calculating the difference between 2 strings
