@@ -1,6 +1,5 @@
 <!--
 **kristensala/kristensala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
@@ -12,3 +11,18 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### Projects
+- [ogui](https://github.com/kristensala/ogui)
+  - SDL3 and OpenGL wrapper
+- [carl_gustaf](https://github.com/kristensala/carl_gustaf)
+  - Application launcher for windows using Win32 api
+- [slate](https://github.com/kristensala/slate)
+  - Experimental text editor using SDL3 and attempt to render text on screen
+- [music_player](https://github.com/kristensala/music_player)
+  - Music player build in Odin using raylib. With custom parsing of mp3, wav and flac files
+  - Integration with dBus on Linux
+- [search_demo](https://github.com/kristensala/search_demo)
+  - Testing text search algoritms (Damerau-Levenshtein).
+  - Q-gram/trigram/n-gram
+  - Calculating the difference between 2 strings
