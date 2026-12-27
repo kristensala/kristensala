@@ -20,7 +20,8 @@ Here are some ideas to get you started:
 - [slate](https://github.com/kristensala/slate) <code>(*Odin, SDL3*)</code>
   - Experimental text editor using SDL3 and attempt to render text on screen
 - [music_player](https://github.com/kristensala/music_player) <code>(*Odin, SDL3 & OpenGL*)</code> ```#in-progress```
-  - Music player build in Odin using raylib. With custom parsing of mp3, wav and flac files
+  - Music player build in Odin using SDL3 & OpenGL. With custom parsing of mp3, wav and flac files
+  - FreeType for text rendering
   - Integration with dBus on Linux
 - [search_demo](https://github.com/kristensala/search_demo) <code>(*Odin*)</code>
   - Testing text search algoritms (Damerau-Levenshtein).
